@@ -1,0 +1,10 @@
+# Bỏ qua các file hệ thống & cache
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+
+# Bỏ qua file dữ liệu lớn (nếu lỡ có copy vào)
+*.zip
+*.tar.gz
+arxiv_data_final/

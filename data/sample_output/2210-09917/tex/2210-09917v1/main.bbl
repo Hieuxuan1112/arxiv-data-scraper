@@ -1,0 +1,560 @@
+\begin{thebibliography}{76}
+\expandafter\ifx\csname natexlab\endcsname\relax\def\natexlab#1{#1}\fi
+
+\bibitem[{Abdibayev et~al.(2021)Abdibayev, Chen, Chen, Poluru, and
+  Subrahmanian}]{weforge}
+Almas Abdibayev, Dongkai Chen, Haipeng Chen, Deepti Poluru, and V.~S.
+  Subrahmanian. 2021.
+\newblock \href {https://doi.org/10.1145/3418289} {Using word embeddings to
+  deter intellectual property theft through automated generation of fake
+  documents}.
+\newblock \emph{ACM Trans. Manage. Inf. Syst.}, 12(2).
+
+\bibitem[{Akbar et~al.(2022)Akbar, Halim, Hu, Singhal, Khan, and
+  Thuraisingham}]{akbar2022knowledge}
+Khandakar~Ashrafi Akbar, Sadaf~Md Halim, Yibo Hu, Anoop Singhal, Latifur Khan,
+  and Bhavani Thuraisingham. 2022.
+\newblock Knowledge mining in cybersecurity: From attack to defense.
+\newblock In \emph{IFIP Annual Conference on Data and Applications Security and
+  Privacy}, pages 110--122. Springer.
+
+\bibitem[{Alzantot et~al.(2018)Alzantot, Sharma, Elgohary, Ho, Srivastava, and
+  Chang}]{alzantot2018generating}
+Moustafa Alzantot, Yash Sharma, Ahmed Elgohary, Bo-Jhang Ho, Mani Srivastava,
+  and Kai-Wei Chang. 2018.
+\newblock Generating natural language adversarial examples.
+\newblock In \emph{Proceedings of the 2018 Conference on Empirical Methods in
+  Natural Language Processing}, pages 2890--2896.
+
+\bibitem[{Bakhtin et~al.(2019)Bakhtin, Gross, Ott, Deng, Ranzato, and
+  Szlam}]{bakhtin2019real}
+Anton Bakhtin, Sam Gross, Myle Ott, Yuntian Deng, Marc'Aurelio Ranzato, and
+  Arthur Szlam. 2019.
+\newblock Real or fake? learning to discriminate machine from human generated
+  text.
+
+\bibitem[{Barber{\'a} et~al.(2021)Barber{\'a}, Boydstun, Linn, McMahon, and
+  Nagler}]{barbera2021automated}
+Pablo Barber{\'a}, Amber~E Boydstun, Suzanna Linn, Ryan McMahon, and Jonathan
+  Nagler. 2021.
+\newblock Automated text classification of news articles: A practical guide.
+\newblock \emph{Political Analysis}, 29(1):19--42.
+
+\bibitem[{Biewald(2020)}]{wandb}
+Lukas Biewald. 2020.
+\newblock \href {https://www.wandb.com/} {Experiment tracking with weights and
+  biases}.
+\newblock Software available from wandb.com.
+
+\bibitem[{Bowen et~al.(2009)Bowen, Hershkop, Keromytis, and
+  Stolfo}]{bowen2009baiting}
+Brian~M Bowen, Shlomo Hershkop, Angelos~D Keromytis, and Salvatore~J Stolfo.
+  2009.
+\newblock Baiting inside attackers using decoy documents.
+\newblock In \emph{International Conference on Security and Privacy in
+  Communication Systems}, pages 51--70. Springer.
+
+\bibitem[{Brown et~al.(2020)Brown, Mann, Ryder, Subbiah, Kaplan, Dhariwal,
+  Neelakantan, Shyam, Sastry, Askell et~al.}]{brown2020language}
+Tom~B Brown, Benjamin Mann, Nick Ryder, Melanie Subbiah, Jared Kaplan, Prafulla
+  Dhariwal, Arvind Neelakantan, Pranav Shyam, Girish Sastry, Amanda Askell,
+  et~al. 2020.
+\newblock Language models are few-shot learners.
+\newblock \emph{arXiv preprint arXiv:2005.14165}.
+
+\bibitem[{Chakraborty et~al.(2021)Chakraborty, Jajodia, Katz, Picariello,
+  Sperli, and Subrahmanian}]{forge}
+Tanmoy Chakraborty, Sushil Jajodia, Jonathan Katz, Antonio Picariello,
+  Giancarlo Sperli, and V.~S. Subrahmanian. 2021.
+\newblock \href {https://doi.org/10.1109/TDSC.2019.2898661} {A fake online
+  repository generation engine for cyber deception}.
+\newblock \emph{IEEE Transactions on Dependable and Secure Computing},
+  18(2):518--533.
+
+\bibitem[{Clark et~al.(2021)Clark, August, Serrano, Haduong, Gururangan, and
+  Smith}]{clark2021all}
+Elizabeth Clark, Tal August, Sofia Serrano, Nikita Haduong, Suchin Gururangan,
+  and Noah~A Smith. 2021.
+\newblock All that’s ‘human’is not gold: Evaluating human evaluation of
+  generated text.
+\newblock In \emph{Proceedings of the 59th Annual Meeting of the Association
+  for Computational Linguistics and the 11th International Joint Conference on
+  Natural Language Processing (Volume 1: Long Papers)}, pages 7282--7296.
+
+\bibitem[{Clark et~al.(2018)Clark, Ji, and Smith}]{clark2018neural}
+Elizabeth Clark, Yangfeng Ji, and Noah~A Smith. 2018.
+\newblock Neural text generation in stories using entity representations as
+  context.
+\newblock In \emph{Association for Computational Linguistics: Human Language
+  Technologies}.
+
+\bibitem[{Clayton(2017)}]{cyber}
+Jay Clayton. 2017.
+\newblock \href
+  {https://www.sec.gov/news/public-statement/statement-clayton-2017-09-20}
+  {Statement on cybersecurity}.
+\newblock Accessed: 2021-11-10.
+
+\bibitem[{Das and Verma(2020)}]{das2020can}
+Avisha Das and Rakesh~M Verma. 2020.
+\newblock Can machines tell stories? a comparative study of deep neural
+  language models and metrics.
+\newblock \emph{IEEE Access}, 8:181258--181292.
+
+\bibitem[{Dathathri et~al.(2020)Dathathri, Madotto, Lan, Hung, Frank, Molino,
+  Yosinski, and Liu}]{pplm}
+Sumanth Dathathri, Andrea Madotto, Janice Lan, Jane Hung, Eric Frank, Piero
+  Molino, Jason Yosinski, and Rosanne Liu. 2020.
+\newblock \href {https://openreview.net/forum?id=H1edEyBKDS} {Plug and play
+  language models: A simple approach to controlled text generation}.
+\newblock In \emph{International Conference on Learning Representations}.
+
+\bibitem[{Devlin et~al.(2018)Devlin, Chang, Lee, and Toutanova}]{bert}
+Jacob Devlin, Ming-Wei Chang, Kenton Lee, and Kristina Toutanova. 2018.
+\newblock Bert: Pre-training of deep bidirectional transformers for language
+  understanding.
+\newblock \emph{arXiv preprint arXiv:1810.04805}.
+
+\bibitem[{Donahue et~al.(2020)Donahue, Lee, and Liang}]{ilm}
+Chris Donahue, Mina Lee, and Percy Liang. 2020.
+\newblock Enabling language models to fill in the blanks.
+\newblock In \emph{Proceedings of the 58th Annual Meeting of the Association
+  for Computational Linguistics}.
+
+\bibitem[{Fan et~al.(2018)Fan, Lewis, and Dauphin}]{fan2018hierarchical}
+A.~Fan, M.~Lewis, and Y.~Dauphin. 2018.
+\newblock Hierarchical neural story generation.
+\newblock \emph{arXiv preprint arXiv:1805.04833}.
+
+\bibitem[{Fan et~al.(2019)Fan, Lewis, and Dauphin}]{fan2019strategies}
+Angela Fan, Mike Lewis, and Yann Dauphin. 2019.
+\newblock Strategies for structuring story generation.
+\newblock In \emph{Proceedings of the 57th Annual Meeting of the Association
+  for Computational Linguistics}, pages 2650--2660.
+
+\bibitem[{Fedus et~al.(2018)Fedus, Goodfellow, and Dai}]{fedus2018maskgan}
+William Fedus, Ian Goodfellow, and Andrew~M Dai. 2018.
+\newblock Maskgan: Better text generation via filling in the \_.
+\newblock In \emph{International Conference on Learning Representations}.
+
+\bibitem[{Garg and Ramakrishnan(2020)}]{garg2020bae}
+Siddhant Garg and Goutham Ramakrishnan. 2020.
+\newblock Bae: Bert-based adversarial examples for text classification.
+\newblock In \emph{Proceedings of the 2020 Conference on Empirical Methods in
+  Natural Language Processing (EMNLP)}, pages 6174--6181.
+
+\bibitem[{Gehrmann et~al.(2019)Gehrmann, Strobelt, and Rush}]{gltr2019}
+Sebastian Gehrmann, Hendrik Strobelt, and Alexander Rush. 2019.
+\newblock \href {https://doi.org/10.18653/v1/P19-3019} {{GLTR}: Statistical
+  detection and visualization of generated text}.
+\newblock In \emph{Proceedings of the 57th Annual Meeting of the Association
+  for Computational Linguistics: System Demonstrations}, pages 111--116,
+  Florence, Italy. Association for Computational Linguistics.
+
+\bibitem[{Goldfarb-Tarrant et~al.(2020)Goldfarb-Tarrant, Chakrabarty,
+  Weischedel, and Peng}]{goldfarb2020content}
+Seraphina Goldfarb-Tarrant, Tuhin Chakrabarty, Ralph Weischedel, and Nanyun
+  Peng. 2020.
+\newblock Content planning for neural story generation with aristotelian
+  rescoring.
+\newblock In \emph{Proceedings of the 2020 Conference on Empirical Methods in
+  Natural Language Processing (EMNLP)}, pages 4319--4338.
+
+\bibitem[{Holtzman et~al.(2019)Holtzman, Buys, Du, Forbes, and
+  Choi}]{holtzman2019curious}
+Ari Holtzman, Jan Buys, Li~Du, Maxwell Forbes, and Yejin Choi. 2019.
+\newblock The curious case of neural text degeneration.
+\newblock In \emph{International Conference on Learning Representations}.
+
+\bibitem[{Hu et~al.(2022)Hu, Hosseini, Parolin, Osorio, Khan, Brandt, and
+  D’Orazio}]{hu2022conflibert}
+Yibo Hu, MohammadSaleh Hosseini, Erick~Skorupa Parolin, Javier Osorio, Latifur
+  Khan, Patrick Brandt, and Vito D’Orazio. 2022.
+\newblock Conflibert: A pre-trained language model for political conflict and
+  violence.
+\newblock In \emph{Proceedings of the 2022 Conference of the North American
+  Chapter of the Association for Computational Linguistics: Human Language
+  Technologies}, pages 5469--5482.
+
+\bibitem[{Hu and Khan(2021)}]{hu2021uncertainty}
+Yibo Hu and Latifur Khan. 2021.
+\newblock Uncertainty-aware reliable text classification.
+\newblock In \emph{Proceedings of the 27th ACM SIGKDD Conference on Knowledge
+  Discovery \& Data Mining}, pages 628--636.
+
+\bibitem[{Ippolito et~al.(2019)Ippolito, Grangier, Callison-Burch, and
+  Eck}]{ippolito2019unsupervised}
+D.~Ippolito, D.~Grangier, C.~Callison-Burch, and D.~Eck. 2019.
+\newblock Unsupervised hierarchical story infilling.
+\newblock In \emph{NAACL Workshop on Narrative Understanding}, pages 37--43.
+
+\bibitem[{Ippolito et~al.(2020{\natexlab{a}})Ippolito, Duckworth,
+  Callison-Burch, and Eck}]{ippolito2020automatic}
+Daphne Ippolito, Daniel Duckworth, Chris Callison-Burch, and Douglas Eck.
+  2020{\natexlab{a}}.
+\newblock Automatic detection of generated text is easiest when humans are
+  fooled.
+\newblock In \emph{Proceedings of the 58th Annual Meeting of the Association
+  for Computational Linguistics}, pages 1808--1822.
+
+\bibitem[{Ippolito et~al.(2020{\natexlab{b}})Ippolito, Grangier, Eck, and
+  Callison-Burch}]{Ippolito2020TowardBS}
+Daphne Ippolito, David Grangier, D.~Eck, and Chris Callison-Burch.
+  2020{\natexlab{b}}.
+\newblock Toward better storylines with sentence-level language models.
+\newblock In \emph{ACL}.
+
+\bibitem[{Jia et~al.(2019)Jia, Raghunathan, G{\"o}ksel, and
+  Liang}]{jia2019certified}
+Robin Jia, Aditi Raghunathan, Kerem G{\"o}ksel, and Percy Liang. 2019.
+\newblock Certified robustness to adversarial word substitutions.
+\newblock In \emph{Proceedings of the 2019 Conference on Empirical Methods in
+  Natural Language Processing and the 9th International Joint Conference on
+  Natural Language Processing (EMNLP-IJCNLP)}, pages 4129--4142.
+
+\bibitem[{Karuna et~al.(2021)Karuna, Purohit, Jajodia, Ganesan, and
+  Uzuner}]{fake_karuna2021}
+Prakruthi Karuna, Hemant Purohit, Sushil Jajodia, Rajesh Ganesan, and Ozlem
+  Uzuner. 2021.
+\newblock \href {https://doi.org/10.1109/JSYST.2020.2980177} {Fake document
+  generation for cyber deception by manipulating text comprehensibility}.
+\newblock \emph{IEEE Systems Journal}, 15(1):835--845.
+
+\bibitem[{Keskar et~al.(2019)Keskar, McCann, Varshney, Xiong, and
+  Socher}]{ctrl}
+Nitish~Shirish Keskar, Bryan McCann, Lav Varshney, Caiming Xiong, and Richard
+  Socher. 2019.
+\newblock {CTRL - A Conditional Transformer Language Model for Controllable
+  Generation}.
+\newblock \emph{arXiv preprint arXiv:1909.05858}.
+
+\bibitem[{Kingma and Ba(2014)}]{adam_optimizer}
+Diederik~P Kingma and Jimmy Ba. 2014.
+\newblock Adam: A method for stochastic optimization.
+\newblock \emph{arXiv preprint arXiv:1412.6980}.
+
+\bibitem[{Krause et~al.(2020)Krause, Gotmare, McCann, Keskar, Joty, Socher, and
+  Rajani}]{KrauseGeDi2020}
+Ben Krause, Akhilesh~Deepak Gotmare, Bryan McCann, Nitish~Shirish Keskar,
+  Shafiq Joty, Richard Socher, and Nazneen~Fatema Rajani. 2020.
+\newblock {GeDi: Generative Discriminator Guided Sequence Generation}.
+\newblock \emph{arXiv preprint arXiv:2009.06367}.
+
+\bibitem[{Lewis et~al.(2019)Lewis, Liu, Goyal, Ghazvininejad, Mohamed, Levy,
+  Stoyanov, and Zettlemoyer}]{bart}
+Mike Lewis, Yinhan Liu, Naman Goyal, Marjan Ghazvininejad, Abdelrahman Mohamed,
+  Omer Levy, Ves Stoyanov, and Luke Zettlemoyer. 2019.
+\newblock Bart: Denoising sequence-to-sequence pre-training for natural
+  language generation, translation, and comprehension.
+\newblock \emph{arXiv preprint arXiv:1910.13461}.
+
+\bibitem[{Li et~al.(2021)Li, Zhang, Peng, Chen, Brockett, Sun, and
+  Dolan}]{clare}
+Dianqi Li, Yizhe Zhang, Hao Peng, Liqun Chen, Chris Brockett, Ming-Ting Sun,
+  and William~B Dolan. 2021.
+\newblock Contextualized perturbation for textual adversarial attack.
+\newblock In \emph{Proceedings of the 2021 Conference of the North American
+  Chapter of the Association for Computational Linguistics: Human Language
+  Technologies}, pages 5053--5069.
+
+\bibitem[{Li et~al.(2020)Li, Ma, Guo, Xue, and Qiu}]{li2020bert}
+Linyang Li, Ruotian Ma, Qipeng Guo, Xiangyang Xue, and Xipeng Qiu. 2020.
+\newblock Bert-attack: Adversarial attack against bert using bert.
+\newblock In \emph{Proceedings of the 2020 Conference on Empirical Methods in
+  Natural Language Processing (EMNLP)}, pages 6193--6202.
+
+\bibitem[{Liu et~al.(2021)Liu, Sap, Lu, Swayamdipta, Bhagavatula, Smith, and
+  Choi}]{liu2021dexperts}
+Alisa Liu, Maarten Sap, Ximing Lu, Swabha Swayamdipta, Chandra Bhagavatula,
+  Noah~A Smith, and Yejin Choi. 2021.
+\newblock Dexperts: Decoding-time controlled text generation with experts and
+  anti-experts.
+\newblock In \emph{Proceedings of the 59th Annual Meeting of the Association
+  for Computational Linguistics and the 11th International Joint Conference on
+  Natural Language Processing (Volume 1: Long Papers)}, pages 6691--6706.
+
+\bibitem[{Liu et~al.(2016)Liu, Lowe, Serban, Noseworthy, Charlin, and
+  Pineau}]{liu2016not}
+Chia-Wei Liu, Ryan Lowe, Iulian~Vlad Serban, Mike Noseworthy, Laurent Charlin,
+  and Joelle Pineau. 2016.
+\newblock How not to evaluate your dialogue system: An empirical study of
+  unsupervised evaluation metrics for dialogue response generation.
+\newblock In \emph{Proceedings of the 2016 Conference on Empirical Methods in
+  Natural Language Processing}, pages 2122--2132.
+
+\bibitem[{Liu et~al.(2019)Liu, Fu, Liu, and Lv}]{liu-etal-2019-tigs}
+Dayiheng Liu, Jie Fu, Pengfei Liu, and Jiancheng Lv. 2019.
+\newblock \href {https://doi.org/10.18653/v1/P19-1406} {{TIGS}: An inference
+  algorithm for text infilling with gradient search}.
+\newblock In \emph{Proceedings of the 57th Annual Meeting of the Association
+  for Computational Linguistics}, pages 4146--4156, Florence, Italy.
+  Association for Computational Linguistics.
+
+\bibitem[{Masud et~al.(2007)Masud, Khan, and Thuraisingham}]{masud2007hybrid}
+Mohammad~M Masud, Latifur Khan, and Bhavani Thuraisingham. 2007.
+\newblock A hybrid model to detect malicious executables.
+\newblock In \emph{2007 IEEE International Conference on Communications}, pages
+  1443--1448. IEEE.
+
+\bibitem[{Mikolov et~al.(2013)Mikolov, Chen, Corrado, and
+  Dean}]{Mikolov2013EfficientEO}
+Tomas Mikolov, Kai Chen, Gregory~S. Corrado, and Jeffrey Dean. 2013.
+\newblock Efficient estimation of word representations in vector space.
+\newblock In \emph{ICLR}.
+
+\bibitem[{Mikolov et~al.(2018)Mikolov, Grave, Bojanowski, Puhrsch, and
+  Joulin}]{mikolov2018advances}
+Tomas Mikolov, Edouard Grave, Piotr Bojanowski, Christian Puhrsch, and Armand
+  Joulin. 2018.
+\newblock Advances in pre-training distributed word representations.
+\newblock In \emph{Proceedings of the International Conference on Language
+  Resources and Evaluation (LREC 2018)}.
+
+\bibitem[{Morris et~al.(2020)Morris, Lifland, Yoo, Grigsby, Jin, and
+  Qi}]{Morris2020TextAttackAF}
+John~X. Morris, Eli Lifland, Jin~Yong Yoo, Jake Grigsby, Di~Jin, and Yanjun Qi.
+  2020.
+\newblock Textattack: A framework for adversarial attacks, data augmentation,
+  and adversarial training in nlp.
+\newblock In \emph{EMNLP}.
+
+\bibitem[{Papineni et~al.(2002)Papineni, Roukos, Ward, and
+  Zhu}]{papineni2002bleu}
+Kishore Papineni, Salim Roukos, Todd Ward, and Wei-Jing Zhu. 2002.
+\newblock Bleu: a method for automatic evaluation of machine translation.
+\newblock In \emph{Proceedings of the 40th annual meeting of the Association
+  for Computational Linguistics}, pages 311--318.
+
+\bibitem[{Parolin et~al.(2021)Parolin, Hu, Khan, Osorio, Brandt, and
+  D’Orazio}]{parolin2021come}
+Erick~Skorupa Parolin, Yibo Hu, Latifur Khan, Javier Osorio, Patrick~T Brandt,
+  and Vito D’Orazio. 2021.
+\newblock Come-ke: A new transformers based approach for knowledge extraction
+  in conflict and mediation domain.
+\newblock In \emph{2021 IEEE International Conference on Big Data (Big Data)},
+  pages 1449--1459. IEEE.
+
+\bibitem[{Pennington et~al.(2014)Pennington, Socher, and
+  Manning}]{pennington2014glove}
+Jeffrey Pennington, Richard Socher, and Christopher~D Manning. 2014.
+\newblock Glove: Global vectors for word representation.
+\newblock In \emph{Proceedings of the 2014 conference on empirical methods in
+  natural language processing (EMNLP)}, pages 1532--1543.
+
+\bibitem[{Radford et~al.(2019)Radford, Wu, Child, Luan, Amodei, and
+  Sutskever}]{gpt2}
+Alec Radford, Jeff Wu, R.~Child, David Luan, Dario Amodei, and Ilya Sutskever.
+  2019.
+\newblock Language models are unsupervised multitask learners.
+\newblock \emph{OpenAI blog}, 1(8):9.
+
+\bibitem[{Raffel et~al.(2020)Raffel, Shazeer, Roberts, Lee, Narang, Matena,
+  Zhou, Li, Liu et~al.}]{t5}
+Colin Raffel, Noam Shazeer, Adam Roberts, Katherine Lee, Sharan Narang, Michael
+  Matena, Yanqi Zhou, Wei Li, Peter~J Liu, et~al. 2020.
+\newblock Exploring the limits of transfer learning with a unified text-to-text
+  transformer.
+\newblock \emph{J. Mach. Learn. Res.}, 21(140):1--67.
+
+\bibitem[{Ranade et~al.(2021)Ranade, Piplai, Mittal, Joshi, and
+  Finin}]{fake_gpt}
+Priyanka Ranade, Aritran Piplai, Sudip Mittal, Anupam Joshi, and Tim Finin.
+  2021.
+\newblock Generating fake cyber threat intelligence using transformer-based
+  models.
+\newblock \emph{arXiv preprint arXiv:2102.04351}.
+
+\bibitem[{Rashkin et~al.(2020)Rashkin, Celikyilmaz, Choi, and
+  Gao}]{rashkin2020plotmachines}
+Hannah Rashkin, Asli Celikyilmaz, Yejin Choi, and Jianfeng Gao. 2020.
+\newblock Plotmachines: Outline-conditioned generation with dynamic plot state
+  tracking.
+\newblock \emph{arXiv preprint arXiv:2004.14967}.
+
+\bibitem[{Ren et~al.(2019)Ren, Deng, He, and Che}]{ren2019generating}
+Shuhuai Ren, Yihe Deng, Kun He, and Wanxiang Che. 2019.
+\newblock Generating natural language adversarial examples through probability
+  weighted word saliency.
+\newblock In \emph{Proceedings of the 57th Annual Meeting of the Association
+  for Computational Linguistics}, pages 1085--1097.
+
+\bibitem[{Ribeiro et~al.(2020)Ribeiro, Wu, Guestrin, and
+  Singh}]{Ribeiro2020BeyondAB}
+Marco~T{\'u}lio Ribeiro, Tongshuang~(Sherry) Wu, Carlos Guestrin, and Sameer
+  Singh. 2020.
+\newblock Beyond accuracy: Behavioral testing of nlp models with checklist.
+\newblock In \emph{ACL}.
+
+\bibitem[{Rose et~al.(2010)Rose, Engel, Cramer, and Cowley}]{rake}
+Stuart Rose, Dave Engel, Nick Cramer, and Wendy Cowley. 2010.
+\newblock Automatic keyword extraction from individual documents.
+\newblock \emph{Text mining: applications and theory}, 1:1--20.
+
+\bibitem[{Schuster et~al.(2020)Schuster, Schuster, Shah, and
+  Barzilay}]{schuster2020limitations}
+Tal Schuster, Roei Schuster, Darsh~J Shah, and Regina Barzilay. 2020.
+\newblock The limitations of stylometry for detecting machine-generated fake
+  news.
+\newblock \emph{Computational Linguistics}, 46(2):499--510.
+
+\bibitem[{Shen et~al.(2020)Shen, Quach, Barzilay, and Jaakkola}]{shen2020blank}
+Tianxiao Shen, Victor Quach, Regina Barzilay, and Tommi Jaakkola. 2020.
+\newblock {Blank Language Models}.
+\newblock In \emph{Proceedings of the 2020 Conference on Empirical Methods in
+  Natural Language Processing}, Online. Association for Computational
+  Linguistics.
+
+\bibitem[{Skorupa~Parolin et~al.(2022)Skorupa~Parolin, Hosseini, Hu, Khan,
+  Brandt, Osorio, and D'Orazio}]{skorupa2022multi}
+Erick Skorupa~Parolin, MohammadSaleh Hosseini, Yibo Hu, Latifur Khan, Patrick~T
+  Brandt, Javier Osorio, and Vito D'Orazio. 2022.
+\newblock Multi-coped: A multilingual multi-task approach for coding political
+  event data on conflict and mediation domain.
+\newblock In \emph{Proceedings of the 2022 AAAI/ACM Conference on AI, Ethics,
+  and Society}, pages 700--711.
+
+\bibitem[{Tan et~al.(2021)Tan, Yang, Al-Shedivat, Xing, and
+  Hu}]{Tan2021ProgressiveGO}
+Bowen Tan, Zichao Yang, Maruan Al-Shedivat, E.~Xing, and Zhiting Hu. 2021.
+\newblock Progressive generation of long text with pretrained language models.
+\newblock In \emph{NAACL}.
+
+\bibitem[{Taylor(1953)}]{taylor1953cloze}
+Wilson~L Taylor. 1953.
+\newblock “cloze procedure”: A new tool for measuring readability.
+\newblock \emph{Journalism quarterly}, 30(4):415--433.
+
+\bibitem[{Tu et~al.(2008)Tu, Li, Yen, Thuraisingham, and Khan}]{tu2008secure}
+Manghui Tu, Peng Li, I-Ling Yen, Bhavani~M Thuraisingham, and Latifur Khan.
+  2008.
+\newblock Secure data objects replication in data grid.
+\newblock \emph{IEEE Transactions on dependable and secure computing},
+  7(1):50--64.
+
+\bibitem[{Van Der~Lee et~al.(2019)Van Der~Lee, Gatt, Van~Miltenburg, Wubben,
+  and Krahmer}]{van2019best}
+Chris Van Der~Lee, Albert Gatt, Emiel Van~Miltenburg, Sander Wubben, and Emiel
+  Krahmer. 2019.
+\newblock Best practices for the human evaluation of automatically generated
+  text.
+\newblock In \emph{Proceedings of the 12th International Conference on Natural
+  Language Generation}, pages 355--368.
+
+\bibitem[{Voris et~al.(2012)Voris, Boggs, and Stolfo}]{voris2012lost}
+Jonathan Voris, Nathaniel Boggs, and Salvatore~J Stolfo. 2012.
+\newblock Lost in translation: Improving decoy documents via automated
+  translation.
+\newblock In \emph{2012 IEEE Symposium on Security and Privacy Workshops},
+  pages 129--133. IEEE.
+
+\bibitem[{Wang et~al.(2013)Wang, Li, Tan, and Wang}]{Wang2013generation}
+Lei Wang, Chenglong Li, QingFeng Tan, and XueBin Wang. 2013.
+\newblock Generation and distribution of decoy document system.
+\newblock In \emph{International Conference on Trustworthy Computing and
+  Services}, pages 123--129. Springer.
+
+\bibitem[{Wei and Zou(2019)}]{eda}
+Jason Wei and Kai Zou. 2019.
+\newblock Eda: Easy data augmentation techniques for boosting performance on
+  text classification tasks.
+\newblock In \emph{Proceedings of the 2019 Conference on Empirical Methods in
+  Natural Language Processing and the 9th International Joint Conference on
+  Natural Language Processing (EMNLP-IJCNLP)}, pages 6382--6388.
+
+\bibitem[{White and Thompson(2006)}]{white2006using}
+Jonathan White and Dale Thompson. 2006.
+\newblock Using synthetic decoys to digitally watermark personally-identifying
+  data and to promote data security.
+\newblock In \emph{Security and Management}, pages 91--99. Citeseer.
+
+\bibitem[{Whitham(2013)}]{whitham2013automating}
+Ben Whitham. 2013.
+\newblock Automating the generation of fake documents to detect network
+  intruders.
+\newblock \emph{International Journal of Cyber-Security and Digital Forensics},
+  2(1):103.
+
+\bibitem[{Whitham(2017)}]{whitham2017automating}
+Ben Whitham. 2017.
+\newblock Automating the generation of enticing text content for
+  high-interaction honeyfiles.
+\newblock In \emph{Proceedings of the 50th Hawaii International Conference on
+  System Sciences}.
+
+\bibitem[{Wolf et~al.(2020)Wolf, Debut, Sanh, Chaumond, Delangue, Moi, Cistac,
+  Rault, Louf, Funtowicz, Davison, Shleifer, von Platen, Ma, Jernite, Plu, Xu,
+  Scao, Gugger, Drame, Lhoest, and Rush}]{huggingface}
+Thomas Wolf, Lysandre Debut, Victor Sanh, Julien Chaumond, Clement Delangue,
+  Anthony Moi, Pierric Cistac, Tim Rault, Rémi Louf, Morgan Funtowicz, Joe
+  Davison, Sam Shleifer, Patrick von Platen, Clara Ma, Yacine Jernite, Julien
+  Plu, Canwen Xu, Teven~Le Scao, Sylvain Gugger, Mariama Drame, Quentin Lhoest,
+  and Alexander~M. Rush. 2020.
+\newblock \href {https://www.aclweb.org/anthology/2020.emnlp-demos.6}
+  {Transformers: State-of-the-art natural language processing}.
+\newblock In \emph{Proceedings of the 2020 Conference on Empirical Methods in
+  Natural Language Processing: System Demonstrations}, pages 38--45, Online.
+  Association for Computational Linguistics.
+
+\bibitem[{Wu et~al.(2021)Wu, Ribeiro, Heer, and Weld}]{wu2021polyjuice}
+Tongshuang Wu, Marco~Tulio Ribeiro, Jeffrey Heer, and Daniel~S Weld. 2021.
+\newblock Polyjuice: Generating counterfactuals for explaining, evaluating, and
+  improving models.
+\newblock In \emph{Proceedings of the 59th Annual Meeting of the Association
+  for Computational Linguistics}.
+
+\bibitem[{Yang and Klein(2021)}]{yang2021fudge}
+Kevin Yang and Dan Klein. 2021.
+\newblock Fudge: Controlled text generation with future discriminators.
+\newblock In \emph{Proceedings of the 2021 Conference of the North American
+  Chapter of the Association for Computational Linguistics: Human Language
+  Technologies}, pages 3511--3535.
+
+\bibitem[{Yang et~al.(2019)Yang, Dai, Yang, Carbonell, Salakhutdinov, and
+  Le}]{xlnet}
+Zhilin Yang, Zihang Dai, Yiming Yang, Jaime Carbonell, Russ~R Salakhutdinov,
+  and Quoc~V Le. 2019.
+\newblock Xlnet: Generalized autoregressive pretraining for language
+  understanding.
+\newblock \emph{Advances in neural information processing systems}, 32.
+
+\bibitem[{Yao et~al.(2019)Yao, Peng, Weischedel, Knight, Zhao, and
+  Yan}]{peng2019plan}
+L.~Yao, N.~Peng, R.~Weischedel, K.~Knight, D.~Zhao, and R.~Yan. 2019.
+\newblock Plan-and-write: Towards better automatic storytelling.
+\newblock In \emph{Association for the Advancement of Artificial Intelligence
+  (AAAI)}.
+
+\bibitem[{Yuill et~al.(2004)Yuill, Zappe, Denning, and
+  Feer}]{yuill2004honeyfiles}
+Jim Yuill, Mike Zappe, Dorothy Denning, and Fred Feer. 2004.
+\newblock Honeyfiles: deceptive files for intrusion detection.
+\newblock In \emph{Proceedings from the Fifth Annual IEEE SMC Information
+  Assurance Workshop, 2004.}, pages 116--122. IEEE.
+
+\bibitem[{Zaidi et~al.(2019)Zaidi, Cohn, and Haffari}]{zaidi2019decoding}
+Najam Zaidi, Trevor Cohn, and Gholamreza Haffari. 2019.
+\newblock Decoding as dynamic programming for recurrent autoregressive models.
+\newblock In \emph{International Conference on Learning Representations}.
+
+\bibitem[{Zellers et~al.(2021)Zellers, Holtzman, Clark, Qin, Farhadi, and
+  Choi}]{zellers2021turingadvice}
+Rowan Zellers, Ari Holtzman, Elizabeth Clark, Lianhui Qin, Ali Farhadi, and
+  Yejin Choi. 2021.
+\newblock Turingadvice: A generative and dynamic evaluation of language use.
+\newblock In \emph{Proceedings of the 2021 Conference of the North American
+  Chapter of the Association for Computational Linguistics: Human Language
+  Technologies}, pages 4856--4880.
+
+\bibitem[{Zellers et~al.(2019)Zellers, Holtzman, Rashkin, Bisk, Farhadi,
+  Roesner, and Choi}]{Grover}
+Rowan Zellers, Ari Holtzman, Hannah Rashkin, Yonatan Bisk, Ali Farhadi,
+  Franziska Roesner, and Yejin Choi. 2019.
+\newblock Defending against neural fake news.
+\newblock In \emph{Advances in Neural Information Processing Systems 32}.
+
+\bibitem[{Zhu et~al.(2019)Zhu, Hu, and Xing}]{Zhu2019TextI}
+Wanrong Zhu, Zhiting Hu, and E.~Xing. 2019.
+\newblock Text infilling.
+\newblock \emph{ArXiv}, abs/1901.00158.
+
+\end{thebibliography}

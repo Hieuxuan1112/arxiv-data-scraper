@@ -1,0 +1,517 @@
+{
+    "2107.07114": {
+        "reference_paper_title": "Uncertainty-Aware Reliable Text Classification",
+        "authors": [
+            "Yibo Hu",
+            "L. Khan"
+        ],
+        "submission_date": "2021-07-15",
+        "SemanticScholar_ID": "37caf49db601f8017a910a1b5215d103316f2f42"
+    },
+    "2107.00061": {
+        "reference_paper_title": "All That’s ‘Human’ Is Not Gold: Evaluating Human Evaluation of Generated Text",
+        "authors": [
+            "Elizabeth Clark",
+            "Tal August",
+            "Sofia Serrano",
+            "Nikita Haduong",
+            "Suchin Gururangan",
+            "Noah A. Smith"
+        ],
+        "submission_date": "2021-06-30",
+        "SemanticScholar_ID": "a16ae67070de155789a871cb27ecbf9eaa98b379"
+    },
+    "2105.03023": {
+        "reference_paper_title": "DExperts: Decoding-Time Controlled Text Generation with Experts and Anti-Experts",
+        "authors": [
+            "Alisa Liu",
+            "Maarten Sap",
+            "Ximing Lu",
+            "Swabha Swayamdipta",
+            "Chandra Bhagavatula",
+            "Noah A. Smith",
+            "Yejin Choi"
+        ],
+        "submission_date": "2021-05-07",
+        "SemanticScholar_ID": "02f033482b8045c687316ef81ba7aaae9f0a2e1c"
+    },
+    "2104.05218": {
+        "reference_paper_title": "FUDGE: Controlled Text Generation With Future Discriminators",
+        "authors": [
+            "Kevin Yang",
+            "D. Klein"
+        ],
+        "submission_date": "2021-04-11",
+        "SemanticScholar_ID": "b6c4a96e09b9f11e7c70e7f1fbe3f3971b92762d"
+    },
+    "2102.04351": {
+        "reference_paper_title": "Generating Fake Cyber Threat Intelligence Using Transformer-Based Models",
+        "authors": [
+            "P. Ranade",
+            "Aritran Piplai",
+            "Sudip Mittal",
+            "A. Joshi",
+            "Tim Finin"
+        ],
+        "submission_date": "2021-02-08",
+        "SemanticScholar_ID": "0c0510a44b0995a48564cd1521d4d1b0e81eca5f"
+    },
+    "2101.00288": {
+        "reference_paper_title": "Polyjuice: Generating Counterfactuals for Explaining, Evaluating, and Improving Models",
+        "authors": [
+            "Tongshuang Sherry Wu",
+            "Marco Tulio Ribeiro",
+            "Jeffrey Heer",
+            "Daniel S. Weld"
+        ],
+        "submission_date": "2021-01-02",
+        "SemanticScholar_ID": "506e400330356db96ac68685e473f3b6ace370a3"
+    },
+    "2009.09870": {
+        "reference_paper_title": "Content Planning for Neural Story Generation with Aristotelian Rescoring",
+        "authors": [
+            "Seraphina Goldfarb-Tarrant",
+            "Tuhin Chakrabarty",
+            "R. Weischedel",
+            "Nanyun Peng"
+        ],
+        "submission_date": "2020-09-21",
+        "SemanticScholar_ID": "4560660897ca2154c0a303b5802f375c905b332f"
+    },
+    "2009.07502": {
+        "reference_paper_title": "Contextualized Perturbation for Textual Adversarial Attack",
+        "authors": [
+            "Dianqi Li",
+            "Yizhe Zhang",
+            "Hao Peng",
+            "Liqun Chen",
+            "Chris Brockett",
+            "Ming-Ting Sun",
+            "Bill Dolan"
+        ],
+        "submission_date": "2020-09-16",
+        "SemanticScholar_ID": "472cd41fa2ba2e520706f232cae12db4a7b5e60a"
+    },
+    "2009.06367": {
+        "reference_paper_title": "GeDi: Generative Discriminator Guided Sequence Generation",
+        "authors": [
+            "Ben Krause",
+            "Akhilesh Deepak Gotmare",
+            "Bryan McCann",
+            "N. Keskar",
+            "Shafiq R. Joty",
+            "R. Socher",
+            "Nazneen Rajani"
+        ],
+        "submission_date": "2020-09-14",
+        "SemanticScholar_ID": "07bcda1dff9bb696ea9cbc69303eee8bd3d85bd6"
+    },
+    "2005.14165": {
+        "reference_paper_title": "Language Models are Few-Shot Learners",
+        "authors": [
+            "Tom B. Brown",
+            "Benjamin Mann",
+            "Nick Ryder",
+            "Melanie Subbiah",
+            "J. Kaplan",
+            "Prafulla Dhariwal",
+            "Arvind Neelakantan",
+            "Pranav Shyam",
+            "Girish Sastry",
+            "Amanda Askell",
+            "Sandhini Agarwal",
+            "Ariel Herbert-Voss",
+            "Gretchen Krueger",
+            "T. Henighan",
+            "R. Child",
+            "A. Ramesh",
+            "Daniel M. Ziegler",
+            "Jeff Wu",
+            "Clemens Winter",
+            "Christopher Hesse",
+            "Mark Chen",
+            "Eric Sigler",
+            "Ma-teusz Litwin",
+            "Scott Gray",
+            "Benjamin Chess",
+            "Jack Clark",
+            "Christopher Berner",
+            "Sam McCandlish",
+            "Alec Radford",
+            "I. Sutskever",
+            "Dario Amodei"
+        ],
+        "submission_date": "2020-05-28",
+        "SemanticScholar_ID": "90abbc2cf38462b954ae1b772fac9532e2ccd8b0"
+    },
+    "2005.05339": {
+        "reference_paper_title": "Enabling Language Models to Fill in the Blanks",
+        "authors": [
+            "Chris Donahue",
+            "Mina Lee",
+            "Percy Liang"
+        ],
+        "submission_date": "2020-05-11",
+        "SemanticScholar_ID": "94551d326be51a57434659093904524c39b877cd"
+    },
+    "2005.05255": {
+        "reference_paper_title": "Toward Better Storylines with Sentence-Level Language Models",
+        "authors": [
+            "Daphne Ippolito",
+            "David Grangier",
+            "D. Eck",
+            "Chris Callison-Burch"
+        ],
+        "submission_date": "2020-05-11",
+        "SemanticScholar_ID": "3736715a5b9f3383bd359c6e1ed79d3a4ea258f6"
+    },
+    "2005.04118": {
+        "reference_paper_title": "Beyond Accuracy: Behavioral Testing of NLP Models with CheckList",
+        "authors": [
+            "Marco Tulio Ribeiro",
+            "Tongshuang Sherry Wu",
+            "Carlos Guestrin",
+            "Sameer Singh"
+        ],
+        "submission_date": "2020-05-08",
+        "SemanticScholar_ID": "33ec7eb2168e37e3007d1059aa96b9a63254b4da"
+    },
+    "2004.14967": {
+        "reference_paper_title": "PlotMachines: Outline-Conditioned Generation with Dynamic Plot State Tracking",
+        "authors": [
+            "Hannah Rashkin",
+            "Asli Celikyilmaz",
+            "Yejin Choi",
+            "Jianfeng Gao"
+        ],
+        "submission_date": "2020-04-30",
+        "SemanticScholar_ID": "e7c698bdace380f7183dedbe657686f1885f615c"
+    },
+    "2004.01970": {
+        "reference_paper_title": "BAE: BERT-based Adversarial Examples for Text Classification",
+        "authors": [
+            "Siddhant Garg",
+            "Goutham Ramakrishnan"
+        ],
+        "submission_date": "2020-04-04",
+        "SemanticScholar_ID": "06a427e1688f92053a38c73cb4e0da25177c89e7"
+    },
+    "2004.09984": {
+        "reference_paper_title": "BERT-ATTACK: Adversarial Attack against BERT Using BERT",
+        "authors": [
+            "Linyang Li",
+            "Ruotian Ma",
+            "Qipeng Guo",
+            "X. Xue",
+            "Xipeng Qiu"
+        ],
+        "submission_date": "2020-04-01",
+        "SemanticScholar_ID": "f5bf1d83a4d3e55e75dcc28a7bda4e99cce85836"
+    },
+    "2002.03079": {
+        "reference_paper_title": "Blank Language Models",
+        "authors": [
+            "T. Shen",
+            "Victor Quach",
+            "R. Barzilay",
+            "T. Jaakkola"
+        ],
+        "submission_date": "2020-02-08",
+        "SemanticScholar_ID": "0bce17fdfd4872b16c97a89516a24a092cdc3616"
+    },
+    "1911.00650": {
+        "reference_paper_title": "Automatic Detection of Generated Text is Easiest when Humans are Fooled",
+        "authors": [
+            "Daphne Ippolito",
+            "Daniel Duckworth",
+            "Chris Callison-Burch",
+            "D. Eck"
+        ],
+        "submission_date": "2019-11-02",
+        "SemanticScholar_ID": "9146414fca384e73f11ccfd3db8ad6d2a1e8eda2"
+    },
+    "1910.13461": {
+        "reference_paper_title": "BART: Denoising Sequence-to-Sequence Pre-training for Natural Language Generation, Translation, and Comprehension",
+        "authors": [
+            "M. Lewis",
+            "Yinhan Liu",
+            "Naman Goyal",
+            "Marjan Ghazvininejad",
+            "Abdel-rahman Mohamed",
+            "Omer Levy",
+            "Veselin Stoyanov",
+            "Luke Zettlemoyer"
+        ],
+        "submission_date": "2019-10-29",
+        "SemanticScholar_ID": "395de0bd3837fdf4b4b5e5f04835bcc69c279481"
+    },
+    "1910.10683": {
+        "reference_paper_title": "Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer",
+        "authors": [
+            "Colin Raffel",
+            "Noam M. Shazeer",
+            "Adam Roberts",
+            "Katherine Lee",
+            "Sharan Narang",
+            "Michael Matena",
+            "Yanqi Zhou",
+            "Wei Li",
+            "Peter J. Liu"
+        ],
+        "submission_date": "2019-10-23",
+        "SemanticScholar_ID": "6c4b76232bb72897685d19b3d264c6ee3005bc2b"
+    },
+    "1912.02164": {
+        "reference_paper_title": "Plug and Play Language Models: A Simple Approach to Controlled Text Generation",
+        "authors": [
+            "Sumanth Dathathri",
+            "Andrea Madotto",
+            "Janice Lan",
+            "Jane Hung",
+            "Eric Frank",
+            "Piero Molino",
+            "J. Yosinski",
+            "Rosanne Liu"
+        ],
+        "submission_date": "2019-09-25",
+        "SemanticScholar_ID": "e04a80263d252a3d8a382ba37a249b9345620570"
+    },
+    "1909.05858": {
+        "reference_paper_title": "CTRL: A Conditional Transformer Language Model for Controllable Generation",
+        "authors": [
+            "N. Keskar",
+            "Bryan McCann",
+            "L. Varshney",
+            "Caiming Xiong",
+            "R. Socher"
+        ],
+        "submission_date": "2019-09-11",
+        "SemanticScholar_ID": "75acc731bdd2b626edc74672a30da3bc51010ae8"
+    },
+    "1909.00986": {
+        "reference_paper_title": "Certified Robustness to Adversarial Word Substitutions",
+        "authors": [
+            "Robin Jia",
+            "Aditi Raghunathan",
+            "Kerem Göksel",
+            "Percy Liang"
+        ],
+        "submission_date": "2019-09-03",
+        "SemanticScholar_ID": "4690190d6c110f7525f7250e1acf4a4eab42519f"
+    },
+    "1908.09805": {
+        "reference_paper_title": "The Limitations of Stylometry for Detecting Machine-Generated Fake News",
+        "authors": [
+            "Tal Schuster",
+            "R. Schuster",
+            "Darsh J. Shah",
+            "R. Barzilay"
+        ],
+        "submission_date": "2019-08-26",
+        "SemanticScholar_ID": "c88787ed4e6830c4d6595f2d0496641c3d2e4f79"
+    },
+    "1906.08237": {
+        "reference_paper_title": "XLNet: Generalized Autoregressive Pretraining for Language Understanding",
+        "authors": [
+            "Zhilin Yang",
+            "Zihang Dai",
+            "Yiming Yang",
+            "J. Carbonell",
+            "R. Salakhutdinov",
+            "Quoc V. Le"
+        ],
+        "submission_date": "2019-06-19",
+        "SemanticScholar_ID": "e0c6abdbdecf04ffac65c440da77fb9d66bb474c"
+    },
+    "1906.03351": {
+        "reference_paper_title": "Real or Fake? Learning to Discriminate Machine from Human Generated Text",
+        "authors": [
+            "A. Bakhtin",
+            "Sam Gross",
+            "Myle Ott",
+            "Yuntian Deng",
+            "Marc'Aurelio Ranzato",
+            "Arthur Szlam"
+        ],
+        "submission_date": "2019-06-07",
+        "SemanticScholar_ID": "e8e068349efc114589042f30e888b81ea58db86e"
+    },
+    "1906.04043": {
+        "reference_paper_title": "GLTR: Statistical Detection and Visualization of Generated Text",
+        "authors": [
+            "Sebastian Gehrmann",
+            "Hendrik Strobelt",
+            "Alexander M. Rush"
+        ],
+        "submission_date": "2019-06-01",
+        "SemanticScholar_ID": "867db5097ad6aaef098c60b0845785b440eca49a"
+    },
+    "1905.12616": {
+        "reference_paper_title": "Defending Against Neural Fake News",
+        "authors": [
+            "Rowan Zellers",
+            "Ari Holtzman",
+            "Hannah Rashkin",
+            "Yonatan Bisk",
+            "Ali Farhadi",
+            "Franziska Roesner",
+            "Yejin Choi"
+        ],
+        "submission_date": "2019-05-29",
+        "SemanticScholar_ID": "ad7129af0644dbcafa9aa2f111cb76526ea444a1"
+    },
+    "1905.10752": {
+        "reference_paper_title": "TIGS: An Inference Algorithm for Text Infilling with Gradient Search",
+        "authors": [
+            "Dayiheng Liu",
+            "Jie Fu",
+            "Pengfei Liu",
+            "Jiancheng Lv"
+        ],
+        "submission_date": "2019-05-26",
+        "SemanticScholar_ID": "f4dbc630994cb71e16a5959431593583b3bd1574"
+    },
+    "1904.09751": {
+        "reference_paper_title": "The Curious Case of Neural Text Degeneration",
+        "authors": [
+            "Ari Holtzman",
+            "Jan Buys",
+            "Li Du",
+            "Maxwell Forbes",
+            "Yejin Choi"
+        ],
+        "submission_date": "2019-04-22",
+        "SemanticScholar_ID": "cf4aa38ae31b43fd07abe13b4ffdb265babb7be1"
+    },
+    "1902.01109": {
+        "reference_paper_title": "Strategies for Structuring Story Generation",
+        "authors": [
+            "Angela Fan",
+            "M. Lewis",
+            "Yann Dauphin"
+        ],
+        "submission_date": "2019-02-04",
+        "SemanticScholar_ID": "2d6c0f7774d9d30d4972f5dba1d6e5389b3ddd2f"
+    },
+    "1901.11196": {
+        "reference_paper_title": "EDA: Easy Data Augmentation Techniques for Boosting Performance on Text Classification Tasks",
+        "authors": [
+            "Jason Wei",
+            "Kai Zou"
+        ],
+        "submission_date": "2019-01-31",
+        "SemanticScholar_ID": "162cad5df347bdac469331df540440b320b5aa21"
+    },
+    "1901.00158": {
+        "reference_paper_title": "Text Infilling",
+        "authors": [
+            "Wanrong Zhu",
+            "Zhiting Hu",
+            "E. Xing"
+        ],
+        "submission_date": "2019-01-01",
+        "SemanticScholar_ID": "d449657cad3dee1ef2181870bdb2309c80ef6d2b"
+    },
+    "1811.05701": {
+        "reference_paper_title": "Plan-And-Write: Towards Better Automatic Storytelling",
+        "authors": [
+            "Lili Yao",
+            "Nanyun Peng",
+            "R. Weischedel",
+            "Kevin Knight",
+            "Dongyan Zhao",
+            "Rui Yan"
+        ],
+        "submission_date": "2018-11-14",
+        "SemanticScholar_ID": "b0e716728e940eb2164892b7e284940157a2cebe"
+    },
+    "1805.04833": {
+        "reference_paper_title": "Hierarchical Neural Story Generation",
+        "authors": [
+            "Angela Fan",
+            "M. Lewis",
+            "Yann Dauphin"
+        ],
+        "submission_date": "2018-05-01",
+        "SemanticScholar_ID": "29de7c0fb3c09eaf55b20619bceaeafe72fd87a6"
+    },
+    "1804.07998": {
+        "reference_paper_title": "Generating Natural Language Adversarial Examples",
+        "authors": [
+            "M. Alzantot",
+            "Yash Sharma",
+            "Ahmed Elgohary",
+            "Bo-Jhang Ho",
+            "M. Srivastava",
+            "Kai-Wei Chang"
+        ],
+        "submission_date": "2018-04-21",
+        "SemanticScholar_ID": "c68fbc1f4aa72d30974f8a3071054e3b227137fd"
+    },
+    "1801.07736": {
+        "reference_paper_title": "MaskGAN: Better Text Generation via Filling in the ______",
+        "authors": [
+            "W. Fedus",
+            "I. Goodfellow",
+            "Andrew M. Dai"
+        ],
+        "submission_date": "2018-01-23",
+        "SemanticScholar_ID": "7f4afc1bf3272ae6ec00b46e27efc4a4f6b0826d"
+    },
+    "1712.09405": {
+        "reference_paper_title": "Advances in Pre-Training Distributed Word Representations",
+        "authors": [
+            "Tomas Mikolov",
+            "Edouard Grave",
+            "Piotr Bojanowski",
+            "Christian Puhrsch",
+            "Armand Joulin"
+        ],
+        "submission_date": "2017-12-26",
+        "SemanticScholar_ID": "95b3d6b9d50bfd4b0a77a096269762b28e218346"
+    },
+    "1603.08023": {
+        "reference_paper_title": "How NOT To Evaluate Your Dialogue System: An Empirical Study of Unsupervised Evaluation Metrics for Dialogue Response Generation",
+        "authors": [
+            "Chia-Wei Liu",
+            "Ryan Lowe",
+            "Iulian Serban",
+            "Michael Noseworthy",
+            "Laurent Charlin",
+            "Joelle Pineau"
+        ],
+        "submission_date": "2016-03-25",
+        "SemanticScholar_ID": "129cbad01be98ee88a930e31898cb76be79c41c1"
+    },
+    "1412.6980": {
+        "reference_paper_title": "Adam: A Method for Stochastic Optimization",
+        "authors": [
+            "Diederik P. Kingma",
+            "Jimmy Ba"
+        ],
+        "submission_date": "2014-12-22",
+        "SemanticScholar_ID": "a6cb366736791bcccc5c8639de5a8f9636bf87e8"
+    },
+    "1301.3781": {
+        "reference_paper_title": "Efficient Estimation of Word Representations in Vector Space",
+        "authors": [
+            "Tomas Mikolov",
+            "Kai Chen",
+            "G. Corrado",
+            "J. Dean"
+        ],
+        "submission_date": "2013-01-16",
+        "SemanticScholar_ID": "f6b51c8753a871dc94ff32152c00c01e94f90f09"
+    },
+    "1810.04805": {
+        "reference_paper_title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+        "authors": [
+            "Jacob Devlin",
+            "Ming-Wei Chang",
+            "Kenton Lee",
+            "Kristina Toutanova"
+        ],
+        "submission_date": "2019-01-01",
+        "SemanticScholar_ID": "df2b0e26d0599ce3e70df8a9da02e51594e0e992"
+    }
+}
